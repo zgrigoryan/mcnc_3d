@@ -1,0 +1,79 @@
+Outline: 1326 1205
+NumBlocks: 33
+NumTerminals: 40
+NumTiers: 3
+
+bk1 336 133 2
+bk10a 378 119 1
+bk10b 161 140 2
+bk10c 119 49 2
+bk11 175 119 3
+bk12 140 406 2
+bk13 140 497 2
+bk14a 196 119 3
+bk14b 294 119 3
+bk14c 161 119 1
+bk15a 119 266 1
+bk15b 119 336 2
+bk16 119 126 2
+bk17a 371 182 3
+bk17b 182 203 1
+bk18 182 203 2
+bk19 84 119 3
+bk2 133 294 3
+bk20 182 350 3
+bk21 315 140 3
+bk3 133 315 3
+bk4 560 133 1
+bk5a 133 140 2
+bk5b 175 133 3
+bk5c 133 231 2
+bk6 133 315 1
+bk7 182 98 3
+bk8a 210 210 1
+bk8b 126 378 1
+bk9a 182 119 1
+bk9b 119 119 1
+bk9c 357 119 2
+bk9d 119 84 1
+
+VSS terminal 1410 1610 1
+VDD terminal 1856 0 1
+P9 terminal 293 0 1
+P8 terminal 185 0 1
+P7 terminal 1015 0 1
+P6 terminal 909 0 1
+P5 terminal 794 0 1
+P4 terminal 1125 0 1
+P37 terminal 1040 1610 1
+P36 terminal 786 1610 1
+POW terminal 385 1610 1
+P35 terminal 0 532 1
+P34 terminal 0 378 1
+P33 terminal 0 216 1
+P32 terminal 0 686 1
+P31 terminal 0 1348 1
+P30 terminal 570 1610 1
+P3 terminal 1294 1610 1
+P29 terminal 678 1610 1
+P28 terminal 1633 0 1
+P27 terminal 370 1610 1
+P26 terminal 1394 0 1
+P25 terminal 609 0 1
+P24 terminal 2264 185 1
+P23 terminal 2264 948 1
+P22 terminal 2264 801 1
+P21 terminal 1540 1610 1
+P20 terminal 1810 1610 1
+P2 terminal 1240 0 1
+P19 terminal 2264 1564 1
+P18 terminal 2264 1502 1
+P17 terminal 2264 1217 1
+GND terminal 2264 154 1
+P16 terminal 0 840 1
+P15 terminal 0 1094 1
+P14 terminal 2264 378 1
+P13 terminal 2264 663 1
+P12 terminal 2264 524 1
+P11 terminal 501 0 1
+P10 terminal 401 0 1

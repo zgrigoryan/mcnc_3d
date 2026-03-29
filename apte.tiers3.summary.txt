@@ -1,0 +1,9 @@
+blocks: 9
+terminals: 73
+outline: 11894 6314
+tiers: 3
+tier_area:
+  tier 1: 11909740 (25.58%)
+  tier 2: 17325944 (37.21%)
+  tier 3: 17325944 (37.21%)
+cut_nets: 44 cut nets out of 96 (45.83%)

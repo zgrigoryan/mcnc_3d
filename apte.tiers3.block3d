@@ -1,0 +1,88 @@
+Outline: 11894 6314
+NumBlocks: 9
+NumTerminals: 73
+NumTiers: 3
+
+cc_11 3146 1826 2
+cc_12 3146 1826 3
+cc_13 3146 1826 2
+cc_14 3146 1826 3
+cc_21 3186 1832 1
+cc_22 3186 1832 2
+cc_23 3186 1832 3
+cc_24 3186 1832 1
+clk 826 286 1
+
+new0 terminal 0 3000 1
+new1 terminal 0 3480 1
+new2 terminal 0 3960 1
+new3 terminal 0 4440 1
+new4 terminal 0 4920 1
+new5 terminal 0 5400 1
+new6 terminal 0 5880 1
+new7 terminal 0 6360 1
+new8 terminal 0 6840 1
+new10 terminal 0 7320 1
+new11 terminal 0 7800 1
+new12 terminal 0 8280 1
+new14 terminal 0 8760 1
+new15 terminal 0 9240 1
+new16 terminal 0 9720 1
+new17 terminal 0 10200 1
+new18 terminal 0 10680 1
+VSS terminal 0 11160 1
+new19 terminal 2040 0 1
+new20 terminal 2520 0 1
+new21 terminal 3000 0 1
+new22 terminal 3480 0 1
+new28 terminal 3960 0 1
+new29 terminal 4440 0 1
+new30 terminal 4920 0 1
+new31 terminal 5400 0 1
+new32 terminal 5880 0 1
+new33 terminal 6360 0 1
+new39 terminal 6840 0 1
+new40 terminal 7320 0 1
+new41 terminal 7800 0 1
+new42 terminal 8280 0 1
+new43 terminal 8760 0 1
+new44 terminal 9240 0 1
+new46 terminal 9720 0 1
+new50 terminal 10200 0 1
+VDD terminal 10680 0 1
+new51 terminal 12600 3000 1
+new52 terminal 12600 3480 1
+new54 terminal 12600 3960 1
+new55 terminal 12600 4440 1
+new56 terminal 12600 4920 1
+new57 terminal 12600 5400 1
+new58 terminal 12600 5880 1
+new59 terminal 12600 6360 1
+new60 terminal 12600 6840 1
+new62 terminal 12600 7320 1
+new63 terminal 12600 7800 1
+new64 terminal 12600 8280 1
+new65 terminal 12600 8760 1
+new66 terminal 12600 9240 1
+new67 terminal 12600 9720 1
+new69 terminal 12600 10200 1
+new70 terminal 12600 10680 1
+GND terminal 12600 11160 1
+new71 terminal 2040 12600 1
+new72 terminal 2520 12600 1
+new73 terminal 3000 12600 1
+new74 terminal 3480 12600 1
+new75 terminal 3960 12600 1
+new76 terminal 4440 12600 1
+new77 terminal 4920 12600 1
+new78 terminal 5400 12600 1
+new79 terminal 5880 12600 1
+new80 terminal 6360 12600 1
+new81 terminal 6840 12600 1
+new82 terminal 7320 12600 1
+new83 terminal 7800 12600 1
+new84 terminal 8280 12600 1
+new85 terminal 8760 12600 1
+new86 terminal 9240 12600 1
+Phi terminal 9720 12600 1
+TestHS1 terminal 10200 12600 1

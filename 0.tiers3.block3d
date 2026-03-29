@@ -1,0 +1,10 @@
+Outline: 120 120
+NumBlocks: 4
+NumTerminals: 0
+NumTiers: 3
+
+A 40 50 3
+B 60 50 1
+C 60 50 2
+D 40 50 3
+
